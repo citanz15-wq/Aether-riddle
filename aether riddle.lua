@@ -444,7 +444,7 @@ end
 local httpRequest = (syn and syn.request) or http_request or request or (http and http.request)
 local HS = HttpService
 local GROQ_API_KEY = (getgenv().GROQ_API_KEY and #tostring(getgenv().GROQ_API_KEY) > 0 and tostring(getgenv().GROQ_API_KEY))
-	or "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"
+	or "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"
 
 
 -- Require game ModuleScripts (Traced Riddler approach)
